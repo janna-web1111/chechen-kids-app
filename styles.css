@@ -65,7 +65,6 @@ header {
     position: absolute;
     bottom: -10px;
     width: 120px;
-    animation: bounce 3s infinite alternate;
 }
 
 .mascot-left {
@@ -74,12 +73,54 @@ header {
 
 .mascot-right {
     right: 10%;
-    animation-delay: 1.5s;
 }
 
-@keyframes bounce {
-    0% { transform: translateY(0); }
-    100% { transform: translateY(-15px); }
+/* LANGUAGE PICKER */
+.lang-picker {
+    display: flex;
+    gap: 0.5rem;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-top: 1rem;
+}
+
+.lang-btn {
+    display: flex;
+    align-items: center;
+    gap: 0.3rem;
+    background: rgba(255,255,255,0.25);
+    border: 2px solid rgba(255,255,255,0.3);
+    color: var(--color-white);
+    padding: 0.35rem 0.7rem;
+    border-radius: 12px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: var(--transition);
+    backdrop-filter: blur(4px);
+}
+
+.lang-btn:hover {
+    background: rgba(255,255,255,0.4);
+    border-color: rgba(255,255,255,0.6);
+    transform: translateY(-2px);
+}
+
+.lang-btn.active {
+    background: var(--color-white);
+    color: var(--color-dark-green);
+    border-color: var(--color-yellow);
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    transform: scale(1.05);
+}
+
+.lang-flag {
+    font-size: 1.1rem;
+    line-height: 1;
+}
+
+.lang-name {
+    font-size: 0.8rem;
 }
 
 /* MAIN CONTAINERS */
@@ -1021,6 +1062,16 @@ footer {
     .wordhunt-options {
         grid-template-columns: 1fr;
     }
+    .lang-picker {
+        gap: 0.3rem;
+    }
+    .lang-btn {
+        padding: 0.25rem 0.5rem;
+        font-size: 0.75rem;
+    }
+    .lang-name {
+        font-size: 0.7rem;
+    }
 }
 
 @media (max-width: 480px) {
@@ -1040,5 +1091,11 @@ footer {
     .level-btn {
         width: 130px;
         padding: 1rem;
+    }
+    .lang-name {
+        display: none;
+    }
+    .lang-btn {
+        padding: 0.3rem 0.5rem;
     }
 }

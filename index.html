@@ -12,100 +12,102 @@
 <body>
 
     <header>
-        <img src="images/mascot_pink.png" alt="Netzes Mädchen im Hijab Mascot" class="mascot mascot-left">
+        <img src="images/mascot_pink.png" alt="Mascot" class="mascot mascot-left">
         <div class="header-content">
-            <h1>Lerne mit Sofi Tschetschenisch!</h1>
-            <p>Hallo! Was möchtest du heute lernen?</p>
+            <h1 data-t="pageTitle">Lerne mit Sofi Tschetschenisch!</h1>
+            <p data-t="greeting">Hallo! Was möchtest du heute lernen?</p>
+            <!-- Language Picker -->
+            <div id="lang-picker" class="lang-picker"></div>
         </div>
-        <img src="images/mascot_green.png" alt="Schlaues Mädchen im Hijab Mascot" class="mascot mascot-right">
+        <img src="images/mascot_green.png" alt="Mascot" class="mascot mascot-right">
     </header>
 
     <main>
         <!-- DASHBOARD VIEW -->
         <section id="dashboard-view" class="view active">
-            <h2>Wähle eine Aktivität</h2>
+            <h2 data-t="chooseActivity">Wähle eine Aktivität</h2>
             <div class="activity-grid">
                 <div class="activity-card" data-activity="flashcards" id="act-flashcards">
                     <div class="activity-icon">🃏</div>
-                    <h3>Karteikarten</h3>
-                    <p>Lerne neue Wörter</p>
+                    <h3 data-t="flashcards">Karteikarten</h3>
+                    <p data-t="flashcardsDesc">Lerne neue Wörter</p>
                 </div>
                 <div class="activity-card" data-activity="quiz" id="act-quiz">
                     <div class="activity-icon">🧠</div>
-                    <h3>Wörter-Quiz</h3>
-                    <p>Teste dein Wissen</p>
+                    <h3 data-t="quiz">Wörter-Quiz</h3>
+                    <p data-t="quizDesc">Teste dein Wissen</p>
                 </div>
                 <div class="activity-card" data-activity="matching" id="act-matching">
                     <div class="activity-icon">🔗</div>
-                    <h3>Zuordnen</h3>
-                    <p>Finde die Paare</p>
+                    <h3 data-t="matching">Zuordnen</h3>
+                    <p data-t="matchingDesc">Finde die Paare</p>
                 </div>
                 <div class="activity-card" data-activity="spelling" id="act-spelling">
                     <div class="activity-icon">✏️</div>
-                    <h3>Buchstabieren</h3>
-                    <p>Schreibe das Wort</p>
+                    <h3 data-t="spelling">Buchstabieren</h3>
+                    <p data-t="spellingDesc">Schreibe das Wort</p>
                 </div>
                 <div class="activity-card" data-activity="reading" id="act-reading">
                     <div class="activity-icon">📖</div>
-                    <h3>Lesen</h3>
-                    <p>Kleine Geschichten</p>
+                    <h3 data-t="reading">Lesen</h3>
+                    <p data-t="readingDesc">Kleine Geschichten</p>
                 </div>
                 <div class="activity-card" data-activity="listening" id="act-listening">
                     <div class="activity-icon">🎯</div>
-                    <h3>Wortjagd</h3>
-                    <p>Finde das richtige Wort</p>
+                    <h3 data-t="wordhunt">Wortjagd</h3>
+                    <p data-t="wordhuntDesc">Finde das richtige Wort</p>
                 </div>
             </div>
         </section>
 
         <!-- LEVEL SELECTION VIEW -->
         <section id="level-selection" class="view hidden">
-            <button class="back-btn" id="back-to-dashboard">⬅ Zurück</button>
-            <h2 id="level-select-title">Wähle dein Level</h2>
+            <button class="back-btn" id="back-to-dashboard" data-t="back">⬅ Zurück</button>
+            <h2 id="level-select-title" data-t="chooseLevel">Wähle dein Level</h2>
             <div class="level-grid">
                 <button class="level-btn" data-level="A0">
                     <span class="level-emoji">🌱</span>
                     <span class="level-title">Level 0</span>
-                    <span class="level-desc">Anfänger</span>
+                    <span class="level-desc" data-t="levelA0">Anfänger</span>
                 </button>
                 <button class="level-btn" data-level="A1">
                     <span class="level-emoji">🌿</span>
                     <span class="level-title">Level A1</span>
-                    <span class="level-desc">Einfach</span>
+                    <span class="level-desc" data-t="levelA1">Einfach</span>
                 </button>
                 <button class="level-btn" data-level="A2">
                     <span class="level-emoji">🌳</span>
                     <span class="level-title">Level A2</span>
-                    <span class="level-desc">Alltag</span>
+                    <span class="level-desc" data-t="levelA2">Alltag</span>
                 </button>
                 <button class="level-btn" data-level="B1">
                     <span class="level-emoji">⭐</span>
                     <span class="level-title">Level B1</span>
-                    <span class="level-desc">Mittel</span>
+                    <span class="level-desc" data-t="levelB1">Mittel</span>
                 </button>
                 <button class="level-btn" data-level="B2">
                     <span class="level-emoji">🏆</span>
                     <span class="level-title">Level B2</span>
-                    <span class="level-desc">Fortgeschritten</span>
+                    <span class="level-desc" data-t="levelB2">Fortgeschritten</span>
                 </button>
             </div>
         </section>
 
         <!-- FLASHCARDS VIEW -->
         <section id="flashcards-view" class="view hidden">
-            <button class="back-btn" id="back-to-levels">⬅ Zurück</button>
+            <button class="back-btn" id="back-to-levels" data-t="back">⬅ Zurück</button>
 
             <h2 id="current-level-title">Level 0: Basics</h2>
             <div class="flashcard-container">
                 <div class="flashcard" id="flashcard">
                     <div class="flashcard-inner">
                         <div class="flashcard-front">
-                            <span class="word-type" id="front-type">Deutsch</span>
+                            <span class="word-type" id="front-type" data-t="langLabel">Deutsch</span>
                             <h3 id="german-word">Mutter</h3>
-                            <p class="instruction">Klicke, um umzudrehen!</p>
+                            <p class="instruction" data-t="clickToFlip">Klicke, um umzudrehen!</p>
                         </div>
                         <div class="flashcard-back">
-                            <span class="word-type" id="back-type">Tschetschenisch</span>
+                            <span class="word-type" id="back-type" data-t="chechen">Tschetschenisch</span>
                             <h3 id="chechen-word">Нана</h3>
                             <p class="pronunciation" id="pronunciation">(Nana)</p>
                         </div>
@@ -114,20 +116,20 @@
             </div>
 
             <div class="controls">
-                <button id="prev-btn" class="control-btn">Vorheriges</button>
+                <button id="prev-btn" class="control-btn" data-t="previous">Vorheriges</button>
                 <span id="card-counter">1 / 10</span>
-                <button id="next-btn" class="control-btn">Nächstes</button>
+                <button id="next-btn" class="control-btn" data-t="next">Nächstes</button>
             </div>
 
             <div class="quiz-prompt">
-                <button id="start-quiz-btn" class="quiz-btn">Quiz Starten 🚀</button>
+                <button id="start-quiz-btn" class="quiz-btn" data-t="startQuiz">Quiz Starten 🚀</button>
             </div>
         </section>
 
         <!-- QUIZ VIEW -->
         <section id="quiz-view" class="view hidden">
-            <button class="back-btn" id="back-to-flashcards">⬅ Abbrechen</button>
-            <h2>Quiz Zeit! 🧠</h2>
+            <button class="back-btn" id="back-to-flashcards" data-t="cancel">⬅ Abbrechen</button>
+            <h2 data-t="quizTime">Quiz Zeit! 🧠</h2>
             <div class="quiz-container">
                 <h3 id="quiz-question">Wie sagt man "Mutter"?</h3>
                 <div class="quiz-options" id="quiz-options">
@@ -137,14 +139,14 @@
             </div>
             <div class="controls">
                 <span id="quiz-score">Punkte: 0</span>
-                <button id="next-question-btn" class="control-btn hidden">Nächste Frage</button>
+                <button id="next-question-btn" class="control-btn hidden" data-t="nextQuestion">Nächste Frage</button>
             </div>
         </section>
 
         <!-- MATCHING GAME VIEW -->
         <section id="matching-view" class="view hidden">
-            <button class="back-btn" id="back-from-matching">⬅ Zurück</button>
-            <h2>Finde die Paare! 🔗</h2>
+            <button class="back-btn" id="back-from-matching" data-t="back">⬅ Zurück</button>
+            <h2 data-t="findPairs">Finde die Paare! 🔗</h2>
             <div class="matching-info">
                 <span id="matching-score">Paare: 0 / 5</span>
                 <span id="matching-timer">⏱ 0s</span>
@@ -157,22 +159,22 @@
 
         <!-- SPELLING GAME VIEW -->
         <section id="spelling-view" class="view hidden">
-            <button class="back-btn" id="back-from-spelling">⬅ Zurück</button>
-            <h2>Buchstabieren! ✏️</h2>
+            <button class="back-btn" id="back-from-spelling" data-t="back">⬅ Zurück</button>
+            <h2 data-t="spellingHeading">Buchstabieren! ✏️</h2>
             <div class="spelling-container">
                 <div class="spelling-prompt">
-                    <span class="spelling-label">Deutsch:</span>
+                    <span class="spelling-label" data-t="langLabel">Deutsch:</span>
                     <h3 id="spelling-german-word">Mutter</h3>
                 </div>
                 <div class="spelling-input-area">
-                    <p>Schreibe das Wort auf Tschetschenisch:</p>
-                    <input type="text" id="spelling-input" class="spelling-input" autocomplete="off" placeholder="Tippe hier...">
+                    <p data-t="writeInChechen">Schreibe das Wort auf Tschetschenisch:</p>
+                    <input type="text" id="spelling-input" class="spelling-input" autocomplete="off" data-tp="typeHere" placeholder="Tippe hier...">
                     <div class="spelling-hint" id="spelling-hint"></div>
                 </div>
                 <div class="spelling-buttons">
-                    <button id="spelling-check-btn" class="control-btn">Prüfen ✓</button>
-                    <button id="spelling-hint-btn" class="hint-btn">💡 Hinweis</button>
-                    <button id="spelling-skip-btn" class="control-btn">Überspringen →</button>
+                    <button id="spelling-check-btn" class="control-btn" data-t="check">Prüfen ✓</button>
+                    <button id="spelling-hint-btn" class="hint-btn" data-t="hint">💡 Hinweis</button>
+                    <button id="spelling-skip-btn" class="control-btn" data-t="skip">Überspringen →</button>
                 </div>
                 <div id="spelling-feedback" class="feedback hidden"></div>
                 <div class="spelling-progress">
@@ -184,11 +186,11 @@
 
         <!-- WORD HUNT VIEW -->
         <section id="wordhunt-view" class="view hidden">
-            <button class="back-btn" id="back-from-wordhunt">⬅ Zurück</button>
-            <h2>Wortjagd! 🎯</h2>
+            <button class="back-btn" id="back-from-wordhunt" data-t="back">⬅ Zurück</button>
+            <h2 data-t="wordhuntHeading">Wortjagd! 🎯</h2>
             <div class="wordhunt-container">
                 <div class="wordhunt-prompt">
-                    <p>Finde die Übersetzung für:</p>
+                    <p data-t="findTranslation">Finde die Übersetzung für:</p>
                     <h3 id="wordhunt-word">Нана</h3>
                     <p class="wordhunt-pro" id="wordhunt-pro">(Nana)</p>
                 </div>
@@ -205,9 +207,9 @@
 
         <!-- READING: STORY LIST VIEW -->
         <section id="reading-list-view" class="view hidden">
-            <button class="back-btn" id="back-from-reading">⬅ Zurück</button>
-            <h2>📖 Kleine Geschichten</h2>
-            <p class="reading-subtitle">Wähle eine Geschichte zum Lesen!</p>
+            <button class="back-btn" id="back-from-reading" data-t="back">⬅ Zurück</button>
+            <h2 data-t="smallStories">📖 Kleine Geschichten</h2>
+            <p class="reading-subtitle" data-t="chooseStory">Wähle eine Geschichte zum Lesen!</p>
             <div class="story-grid" id="story-grid">
                 <!-- Populated by JS -->
             </div>
@@ -215,7 +217,7 @@
 
         <!-- READING: STORY READER VIEW -->
         <section id="story-reader-view" class="view hidden">
-            <button class="back-btn" id="back-to-story-list">⬅ Zurück zur Liste</button>
+            <button class="back-btn" id="back-to-story-list" data-t="backToList">⬅ Zurück zur Liste</button>
             <div class="story-reader-card">
                 <div class="story-reader-header">
                     <span class="story-level-badge" id="story-level-badge">A0</span>
@@ -226,26 +228,27 @@
                 </div>
                 <div class="story-divider"></div>
                 <div class="story-translation">
-                    <h3>🇩🇪 Übersetzung</h3>
+                    <h3 id="story-translation-heading" data-t="translationLabel">🇩🇪 Übersetzung</h3>
                     <p id="story-translation-text"></p>
                 </div>
                 <div class="story-vocab">
-                    <h3>📝 Neue Wörter</h3>
+                    <h3 id="story-vocab-heading" data-t="newWords">📝 Neue Wörter</h3>
                     <div id="story-vocab-list" class="vocab-chips"></div>
                 </div>
             </div>
             <div class="story-nav-controls">
-                <button id="prev-story-btn" class="control-btn">⬅ Vorherige</button>
-                <button id="next-story-btn" class="control-btn">Nächste ➡</button>
+                <button id="prev-story-btn" class="control-btn" data-t="previousStory">⬅ Vorherige</button>
+                <button id="next-story-btn" class="control-btn" data-t="nextStory">Nächste ➡</button>
             </div>
         </section>
 
     </main>
 
     <footer>
-        <p>Lerne mit Spaß! 🌟</p>
+        <p data-t="learnWithFun">Lerne mit Spaß! 🌟</p>
     </footer>
 
+    <script src="lang.js"></script>
     <script src="app.js"></script>
 </body>
 
