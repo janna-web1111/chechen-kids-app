@@ -65,6 +65,8 @@ header {
     position: absolute;
     bottom: -10px;
     width: 120px;
+    mix-blend-mode: darken;
+    filter: contrast(1.2) brightness(1.1);
 }
 
 .mascot-left {
@@ -1032,10 +1034,13 @@ button {
 /* ===================== FOOTER ===================== */
 
 footer {
+    position: relative;
+    width: 100%;
     margin-top: auto;
     padding: 2rem;
     font-weight: 600;
     color: var(--color-dark-green);
+    text-align: center;
 }
 
 /* ===================== RESPONSIVE ===================== */

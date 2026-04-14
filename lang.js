@@ -66,8 +66,8 @@ const UI = {
     points: { de:'Punkte', ru:'Очки', en:'Points', fr:'Points', nl:'Punten', no:'Poeng' },
     nextQuestion: { de:'Nächste Frage', ru:'Следующий вопрос', en:'Next Question', fr:'Question suivante', nl:'Volgende vraag', no:'Neste spørsmål' },
     wellDone: { de:'Toll gemacht! 🎉', ru:'Отлично! 🎉', en:'Well done! 🎉', fr:'Bravo ! 🎉', nl:'Goed gedaan! 🎉', no:'Godt gjort! 🎉' },
-    tryAgain: { de:'Oops! Versuche es nochmal. 😕', ru:'Ой! Попробуй ещё раз. 😕', en:'Oops! Try again. 😕', fr:'Oups ! Réessaie. 😕', nl:'Oeps! Probeer opnieuw. 😕', no:'Oops! Prøv igjen. 😕' },
-    quizFinished: { de:'Quiz Beendet! Du hast {s} Punkte!', ru:'Тест завершён! У тебя {s} очков!', en:'Quiz Finished! You got {s} points!', fr:'Quiz terminé ! Tu as {s} points !', nl:'Quiz afgelopen! Je hebt {s} punten!', no:'Quiz ferdig! Du fikk {s} poeng!' },
+    tryAgain: { de:'Oops! Versuche es noch einmal. 😕', ru:'Ой! Попробуй ещё раз. 😕', en:'Oops! Try again. 😕', fr:'Oups ! Réessaie. 😕', nl:'Oeps! Probeer het opnieuw. 😕', no:'Oops! Prøv igjen. 😕' },
+    quizFinished: { de:'Quiz beendet! Du hast {s} Punkte!', ru:'Тест завершён! У тебя {s} очков!', en:'Quiz Finished! You got {s} points!', fr:'Quiz terminé ! Tu as {s} points !', nl:'Quiz afgelopen! Je hebt {s} punten!', no:'Quiz ferdig! Du fikk {s} poeng!' },
     clickCancelBack: { de:"Klicke 'Abbrechen' um zurück zu gehen", ru:"Нажми 'Отмена' чтобы вернуться", en:"Click 'Cancel' to go back", fr:"Clique 'Annuler' pour revenir", nl:"Klik 'Annuleren' om terug te gaan", no:"Klikk 'Avbryt' for å gå tilbake" },
 
     // Matching
@@ -94,7 +94,7 @@ const UI = {
     findTranslation: { de:'Finde die Übersetzung für:', ru:'Найди перевод:', en:'Find the translation for:', fr:'Trouve la traduction de :', nl:'Vind de vertaling voor:', no:'Finn oversettelsen for:' },
     exactly: { de:'Genau!', ru:'Точно!', en:'Exactly!', fr:'Exact !', nl:'Precies!', no:'Nøyaktig!' },
     noWord: { de:'Nein,', ru:'Нет,', en:'No,', fr:'Non,', nl:'Nee,', no:'Nei,' },
-    wordhuntDone: { de:'🎯 Wortjagd beendet!', ru:'🎯 Охота завершена!', en:'🎯 Word Hunt finished!', fr:'🎯 Chasse terminée !', nl:'🎯 Woordjacht afgelopen!', no:'🎯 Ordjakt ferdig!' },
+    wordhuntDone: { de:'🎯 Wortjagd beendet!', ru:'🎯 Охота завершена!', en:'🎯 Word Hunt finished!', fr:'🎯 Chasse terminée !', nl:'🎯 Woordjacht voltooid!', no:'🎯 Ordjakt ferdig!' },
 
     // Reading
     smallStories: { de:'📖 Kleine Geschichten', ru:'📖 Маленькие истории', en:'📖 Short Stories', fr:'📖 Petites histoires', nl:'📖 Korte verhalen', no:'📖 Korte historier' },
